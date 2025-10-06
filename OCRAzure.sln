@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OCRAzure", "OCRAzure\OCRAzure.csproj", "{2429FECF-B4AD-4275-9CD8-02C1268ACEDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2429FECF-B4AD-4275-9CD8-02C1268ACEDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2429FECF-B4AD-4275-9CD8-02C1268ACEDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2429FECF-B4AD-4275-9CD8-02C1268ACEDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2429FECF-B4AD-4275-9CD8-02C1268ACEDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46578FE8-9D96-4914-9427-1CBBB57E6545}
+	EndGlobalSection
+EndGlobal

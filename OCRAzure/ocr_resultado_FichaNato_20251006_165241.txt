@@ -1,0 +1,158 @@
+﻿=== RESULTADO OCR AZURE DOCUMENT INTELLIGENCE ===
+Data/Hora: 06/10/2025 16:52:41
+Arquivo Original: FichaNato.pdf
+Tamanho do Arquivo: 318.404 bytes (310,94 KB / 0,30 MB)
+Tempo de Processamento: 2,00 segundos
+Velocidade de Processamento: 156 KB/s
+Páginas: 1
+
+--- PÁGINA 1 ---
+Dimensões: 8,2639 x 11,6944
+Linhas: 43
+Palavras: 109
+
+DETRAN-PA
+REGISTRO NACIONAL DE CARTEIRA DE HABILITAÇÃO
+REQUERIMENTO DE INSCRIÇÃO E ATUALIZAÇÃO
+DATA DA SOLICITAÇÃO
+27/11/2023
+REQUERENTE
+NOME
+Fulano de Tal
+NOME DO PAI
+Pai do Candidato
+NOME DA MÃE
+Mãe do Candidato
+CPF
+RENACH
+DATA NASCIMENTO
+04677422516
+123456
+01/01/1990
+DECLARO QUE AS INFORMAÇÕES PRESTADAS NESTE FORMULÁRIO EXPRESSAM A VERDADE, BEM COMO, SOU ALFABETIZADO,
+RESIDENTE E DOMICILIADO NO ESTADO DO PARÁ E PELO QUE EM CASO DE DOLO OU MÁ FÉ RESPONSABILIZO-ME SOB AS PENAS
+DA LEI.
+Foto
+Assinatura
+Polegar Esquerdo
+Ausente
+Indicador Esquerdo
+Ausente
+Médio Esquerdo
+Ausente
+Anelar Esquerdo
+Ausente
+Mínimo Esquerdo
+Amputado
+Polegar Direito
+Amputado
+Indicador Direito
+Amputado
+Médio Direito
+Amputado
+Anelar Direito
+Amputado
+Mínimo Direito
+Amputado
+
+=== TEXTO COMPLETO ===
+DETRAN-PA
+REGISTRO NACIONAL DE CARTEIRA DE HABILITAÇÃO REQUERIMENTO DE INSCRIÇÃO E ATUALIZAÇÃO
+DATA DA SOLICITAÇÃO
+27/11/2023
+REQUERENTE
+NOME
+Fulano de Tal
+NOME DO PAI
+Pai do Candidato
+NOME DA MÃE
+Mãe do Candidato
+CPF
+RENACH
+DATA NASCIMENTO
+04677422516
+123456
+01/01/1990
+DECLARO QUE AS INFORMAÇÕES PRESTADAS NESTE FORMULÁRIO EXPRESSAM A VERDADE, BEM COMO, SOU ALFABETIZADO, RESIDENTE E DOMICILIADO NO ESTADO DO PARÁ E PELO QUE EM CASO DE DOLO OU MÁ FÉ RESPONSABILIZO-ME SOB AS PENAS DA LEI.
+Foto
+Assinatura
+Polegar Esquerdo Ausente
+Indicador Esquerdo
+Ausente
+Médio Esquerdo Ausente
+Anelar Esquerdo Ausente
+Mínimo Esquerdo Amputado
+Polegar Direito Amputado
+Indicador Direito Amputado
+Médio Direito Amputado
+Anelar Direito Amputado
+Mínimo Direito Amputado
+
+=== RELATÓRIO DE DADOS ESTRUTURADOS ===
+Data/Hora: 06/10/2025 16:52:41
+
+CAMPOS IDENTIFICADOS:
+----------------------------------------
+DETRAN: PA
+REGISTRO: NACIONAL DE CARTEIRA DE HABILITAÇÃO
+DATA: DA SOLICITAÇÃO
+NOME: Fulano de Tal
+NOME: DO PAI
+NOME_DO_PAI: do Candidato
+NOME: DA MÃE
+NOME_DA_MAE: do Candidato
+DATA: NASCIMENTO
+
+CONTEÚDO SEM RÓTULO:
+----------------------------------------
+Linha 3: REQUERIMENTO DE INSCRIÇÃO E ATUALIZAÇÃO
+Linha 5: 27/11/2023
+Linha 15: 04677422516
+Linha 16: 123456
+Linha 17: 01/01/1990
+Linha 18: DECLARO QUE AS INFORMAÇÕES PRESTADAS NESTE FORMULÁRIO EXPRESSAM A VERDADE, BEM COMO, SOU ALFABETIZADO,
+Linha 19: RESIDENTE E DOMICILIADO NO ESTADO DO PARÁ E PELO QUE EM CASO DE DOLO OU MÁ FÉ RESPONSABILIZO-ME SOB AS PENAS
+Linha 20: DA LEI.
+Linha 21: Foto
+Linha 22: Assinatura
+Linha 23: Polegar Esquerdo
+Linha 24: Ausente
+Linha 25: Indicador Esquerdo
+Linha 26: Ausente
+Linha 27: Médio Esquerdo
+Linha 28: Ausente
+Linha 29: Anelar Esquerdo
+Linha 30: Ausente
+Linha 31: Mínimo Esquerdo
+Linha 32: Amputado
+Linha 33: Polegar Direito
+Linha 34: Amputado
+Linha 35: Indicador Direito
+Linha 36: Amputado
+Linha 37: Médio Direito
+Linha 38: Amputado
+Linha 39: Anelar Direito
+Linha 40: Amputado
+Linha 41: Mínimo Direito
+Linha 42: Amputado
+
+ESTATÍSTICAS:
+Total de linhas: 39
+Campos com rótulo: 9
+Campos sem rótulo: 30
+Taxa de identificação: 23,1%
+
+
+=== SAÍDA JSON ESTRUTURADA ===
+{
+  "DETRAN": "PA",
+  "REGISTRO": "NACIONAL DE CARTEIRA DE HABILITAÇÃO",
+  "DATA": "DA SOLICITAÇÃO",
+  "NOME": "Fulano de Tal",
+  "NOME": "DO PAI",
+  "NOME_DO_PAI": "do Candidato",
+  "NOME": "DA MÃE",
+  "NOME_DA_MAE": "do Candidato",
+  "DATA": "NASCIMENTO"
+}
+
